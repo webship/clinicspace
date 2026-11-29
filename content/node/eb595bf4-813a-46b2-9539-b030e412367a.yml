@@ -1,0 +1,56 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: eb595bf4-813a-46b2-9539-b030e412367a
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    75f96879-366a-4871-9919-cb0568055904: node
+    17ec846c-5508-40a6-94d8-6001ab19c2dd: node
+    6233f4ad-60b8-473d-84ac-319986cb21e9: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'General check-up: Daniel Reyes'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /general-check-daniel-reyes
+      langcode: en
+  body:
+    -
+      value: '<p>Come 10 minutes early. Bring your identity card and the list of your medicines.</p>'
+      format: content_format
+      summary: ''
+  field_apptstatus:
+    -
+      value: booked
+  field_doctor:
+    -
+      entity: 75f96879-366a-4871-9919-cb0568055904
+  field_patient:
+    -
+      entity: 17ec846c-5508-40a6-94d8-6001ab19c2dd
+  field_service:
+    -
+      entity: 6233f4ad-60b8-473d-84ac-319986cb21e9
+  field_when:
+    -
+      value: '2027-01-14T13:30:00'

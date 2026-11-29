@@ -1,0 +1,37 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4a4400f6-9a10-413b-b9ba-acb70e541125
+  bundle: clinicnotice
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Vaccination day on 6 February'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /vaccination-day-6-february
+      langcode: en
+  body:
+    -
+      value: '<p>Seasonal vaccinations without an appointment on Saturday 6 February, 9:00 to 13:00. Bring your vaccination card.</p>'
+      format: content_format
+      summary: ''

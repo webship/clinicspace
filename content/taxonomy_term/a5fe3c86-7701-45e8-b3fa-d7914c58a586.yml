@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: a5fe3c86-7701-45e8-b3fa-d7914c58a586
+  bundle: clinicspecialty
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Nutrition
+  weight:
+    -
+      value: 5
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

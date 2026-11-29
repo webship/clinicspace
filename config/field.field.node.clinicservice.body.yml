@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.clinicservice
+  module:
+    - text
+id: node.clinicservice.body
+field_name: body
+entity_type: node
+bundle: clinicservice
+label: 'What it is and how to prepare'
+description: 'What happens at the visit and what to bring. The Clinic assistant reads it. Not medical advice.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

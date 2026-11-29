@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_preferred
+    - node.type.clinicrequest
+id: node.clinicrequest.field_preferred
+field_name: field_preferred
+entity_type: node
+bundle: clinicrequest
+label: 'When suits you'
+description: 'The days and times that suit you. The front desk answers with a time.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

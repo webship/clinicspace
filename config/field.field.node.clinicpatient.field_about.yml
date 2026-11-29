@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_about
+    - node.type.clinicpatient
+  module:
+    - text
+id: node.clinicpatient.field_about
+field_name: field_about
+entity_type: node
+bundle: clinicpatient
+label: 'For the front desk'
+description: "How they like to be reached, the language they prefer, what helps them at a visit. Keep medical notes in the clinic's medical record system, not here."
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -1,0 +1,52 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: de086bb3-6dde-4010-ade6-11bcf5071921
+  bundle: clinicservice
+  default_langcode: en
+  depends:
+    75f96879-366a-4871-9919-cb0568055904: node
+    b99c4c15-b779-4f5e-aea8-5fd918f77f16: node
+    5d8377b3-55fb-42ef-8500-0554e1b43648: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: Vaccination
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /vaccination
+      langcode: en
+  body:
+    -
+      value: '<p>Bring your vaccination card. Plan to stay 15 minutes after the vaccination.</p>'
+      format: content_format
+      summary: ''
+  field_doctors:
+    -
+      entity: 75f96879-366a-4871-9919-cb0568055904
+    -
+      entity: b99c4c15-b779-4f5e-aea8-5fd918f77f16
+  field_minutes:
+    -
+      value: 15
+  field_specialty:
+    -
+      entity: 5d8377b3-55fb-42ef-8500-0554e1b43648

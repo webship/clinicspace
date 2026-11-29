@@ -1,0 +1,67 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - display_builder.profile.default
+  module:
+    - ui_patterns
+id: clinicnurse
+admin_label: Nurse
+category: 'Clinic Space'
+frontend: false
+weight: -7
+profile: default
+sources:
+  -
+    node_id: clinicnurse_layout
+    source_id: component
+    source:
+      component:
+        component_id: 'webdashboard:dashboard_two_one'
+        props:
+          reverse:
+            source_id: checkbox
+            source:
+              value: false
+        slots:
+          one:
+            sources:
+              -
+                node_id: clinicnurse_welcome
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:welcome'
+                  'webdashboard_item:welcome':
+                    label: ''
+                    label_display: '0'
+          two:
+            sources:
+              -
+                node_id: clinicnurse_clinicnotices_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: Notices
+                    label_display: visible
+                    view: 'clinicnotices:embed_1'
+          three:
+            sources:
+              -
+                node_id: clinicnurse_clinicappointments_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: 'Coming appointments'
+                    label_display: visible
+                    view: 'clinicappointments:embed_1'
+              -
+                node_id: clinicnurse_clinicquestions_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: 'Questions for the doctor'
+                    label_display: visible
+                    view: 'clinicquestions:embed_1'

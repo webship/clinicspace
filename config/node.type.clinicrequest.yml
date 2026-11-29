@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Appointment request'
+type: clinicrequest
+description: 'What a patient asks the front desk: to book, move or cancel an appointment.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

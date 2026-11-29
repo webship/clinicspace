@@ -1,0 +1,56 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4e198702-4a66-4e82-9afb-7ceaf4f6bb41
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    75f96879-366a-4871-9919-cb0568055904: node
+    6cacc0bc-5aa2-4734-acca-ceada9816758: node
+    de086bb3-6dde-4010-ade6-11bcf5071921: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Vaccination: Grace Okafor'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /vaccination-grace-okafor
+      langcode: en
+  body:
+    -
+      value: '<p>Ground floor room. Bring your vaccination card.</p>'
+      format: content_format
+      summary: ''
+  field_apptstatus:
+    -
+      value: booked
+  field_doctor:
+    -
+      entity: 75f96879-366a-4871-9919-cb0568055904
+  field_patient:
+    -
+      entity: 6cacc0bc-5aa2-4734-acca-ceada9816758
+  field_service:
+    -
+      entity: de086bb3-6dde-4010-ade6-11bcf5071921
+  field_when:
+    -
+      value: '2027-01-12T09:30:00'

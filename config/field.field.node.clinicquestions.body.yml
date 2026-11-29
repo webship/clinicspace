@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.clinicquestions
+  module:
+    - text
+id: node.clinicquestions.body
+field_name: body
+entity_type: node
+bundle: clinicquestions
+label: 'Your questions'
+description: 'What you want to ask the doctor, in your own words. The doctor answers at the visit.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

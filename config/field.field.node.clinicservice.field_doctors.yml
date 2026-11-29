@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_doctors
+    - node.type.clinicdoctor
+    - node.type.clinicservice
+id: node.clinicservice.field_doctors
+field_name: field_doctors
+entity_type: node
+bundle: clinicservice
+label: Doctors
+description: 'The doctors who offer it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      clinicdoctor: clinicdoctor
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

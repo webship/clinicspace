@@ -1,0 +1,37 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: da17dd7b-76f9-4387-af42-aba82887d404
+  bundle: clinicnotice
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Opening hours'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /opening-hours
+      langcode: en
+  body:
+    -
+      value: '<p>The clinic is open Monday to Friday, 8:30 to 17:30. The front desk answers the phone from 8:30 to 16:30. In an emergency, call the emergency number.</p>'
+      format: content_format
+      summary: ''

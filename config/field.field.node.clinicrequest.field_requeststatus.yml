@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_requeststatus
+    - node.type.clinicrequest
+  module:
+    - options
+id: node.clinicrequest.field_requeststatus
+field_name: field_requeststatus
+entity_type: node
+bundle: clinicrequest
+label: Status
+description: 'The front desk sets it to Handled.'
+required: true
+translatable: true
+default_value:
+  -
+    value: waiting
+default_value_callback: ''
+settings: {  }
+field_type: list_string

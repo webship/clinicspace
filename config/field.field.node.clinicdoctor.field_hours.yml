@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hours
+    - node.type.clinicdoctor
+id: node.clinicdoctor.field_hours
+field_name: field_hours
+entity_type: node
+bundle: clinicdoctor
+label: 'Consulting hours'
+description: 'Monday to Thursday, 9:00 to 15:00.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

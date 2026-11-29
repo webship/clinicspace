@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7946389a-20d0-424d-a83c-a0129b703628
+  bundle: clinicrequest
+  default_langcode: en
+  depends:
+    eb595bf4-813a-46b2-9539-b030e412367a: node
+    75f96879-366a-4871-9919-cb0568055904: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'A later time for the check-up on 14 January'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /later-time-check-14-january
+      langcode: en
+  field_appointment:
+    -
+      entity: eb595bf4-813a-46b2-9539-b030e412367a
+  field_doctor:
+    -
+      entity: 75f96879-366a-4871-9919-cb0568055904
+  field_preferred:
+    -
+      value: 'Any afternoon that week after 15:00.'
+  field_requestkind:
+    -
+      value: move
+  field_requeststatus:
+    -
+      value: waiting

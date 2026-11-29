@@ -1,0 +1,56 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 015b20a2-2bbe-41b1-be43-ee326ce89930
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    34d4b4c5-82e3-4882-8b53-7e0eae3cf745: node
+    17ec846c-5508-40a6-94d8-6001ab19c2dd: node
+    8b062a1f-99a6-428c-a34c-e713ed66e323: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Dental check-up and cleaning: Daniel Reyes'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /dental-check-and-cleaning-daniel-reyes
+      langcode: en
+  body:
+    -
+      value: '<p>Next check-up in six months.</p>'
+      format: content_format
+      summary: ''
+  field_apptstatus:
+    -
+      value: done
+  field_doctor:
+    -
+      entity: 34d4b4c5-82e3-4882-8b53-7e0eae3cf745
+  field_patient:
+    -
+      entity: 17ec846c-5508-40a6-94d8-6001ab19c2dd
+  field_service:
+    -
+      entity: 8b062a1f-99a6-428c-a34c-e713ed66e323
+  field_when:
+    -
+      value: '2026-11-17T14:00:00'

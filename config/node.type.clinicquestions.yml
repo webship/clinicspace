@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Questions for the doctor'
+type: clinicquestions
+description: 'What a patient wants to ask at their appointment, prepared before the visit.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

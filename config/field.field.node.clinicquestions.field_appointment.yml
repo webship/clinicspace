@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_appointment
+    - node.type.clinicappointment
+    - node.type.clinicquestions
+id: node.clinicquestions.field_appointment
+field_name: field_appointment
+entity_type: node
+bundle: clinicquestions
+label: Appointment
+description: 'The appointment the questions are for.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      clinicappointment: clinicappointment
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

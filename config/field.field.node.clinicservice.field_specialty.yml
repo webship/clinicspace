@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_specialty
+    - node.type.clinicservice
+    - taxonomy.vocabulary.clinicspecialty
+id: node.clinicservice.field_specialty
+field_name: field_specialty
+entity_type: node
+bundle: clinicservice
+label: Specialty
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      clinicspecialty: clinicspecialty
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

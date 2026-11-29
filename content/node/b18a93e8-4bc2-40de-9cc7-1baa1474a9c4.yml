@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b18a93e8-4bc2-40de-9cc7-1baa1474a9c4
+  bundle: clinicquestions
+  default_langcode: en
+  depends:
+    fbd0f5db-ceb7-4d47-82fe-45b4037722e5: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: "Questions for Theo's check-up"
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /questions-theos-check
+      langcode: en
+  body:
+    -
+      value: '<ul><li>Which vaccinations are due this year?</li><li>Is his sleep enough for his age?</li><li>When should we come next?</li></ul>'
+      format: content_format
+      summary: ''
+  field_appointment:
+    -
+      entity: fbd0f5db-ceb7-4d47-82fe-45b4037722e5

@@ -1,0 +1,49 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1ed26a5b-575a-4b94-87cf-8737a5469d4a
+  bundle: clinicservice
+  default_langcode: en
+  depends:
+    b99c4c15-b779-4f5e-aea8-5fd918f77f16: node
+    e91941f8-4775-4e4e-9d5c-111b490f4556: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Child check-up'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /child-check
+      langcode: en
+  body:
+    -
+      value: "<p>A routine check of a child's growth and development. Bring the child's health booklet. A parent or caregiver stays with the child.</p>"
+      format: content_format
+      summary: ''
+  field_doctors:
+    -
+      entity: b99c4c15-b779-4f5e-aea8-5fd918f77f16
+  field_minutes:
+    -
+      value: 30
+  field_specialty:
+    -
+      entity: e91941f8-4775-4e4e-9d5c-111b490f4556

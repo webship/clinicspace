@@ -1,0 +1,35 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_apptstatus
+field_name: field_apptstatus
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: booked
+      label: Booked
+    -
+      value: moved
+      label: Moved
+    -
+      value: done
+      label: Done
+    -
+      value: cancelled
+      label: Cancelled
+    -
+      value: missed
+      label: Missed
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

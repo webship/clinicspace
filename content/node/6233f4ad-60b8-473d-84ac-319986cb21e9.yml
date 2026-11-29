@@ -1,0 +1,49 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6233f4ad-60b8-473d-84ac-319986cb21e9
+  bundle: clinicservice
+  default_langcode: en
+  depends:
+    75f96879-366a-4871-9919-cb0568055904: node
+    02dce090-92df-467f-9070-0f964e90e496: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'General check-up'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /general-check
+      langcode: en
+  body:
+    -
+      value: '<p>A talk with the doctor and a routine check. Bring your identity card and a list of the medicines you take.</p>'
+      format: content_format
+      summary: ''
+  field_doctors:
+    -
+      entity: 75f96879-366a-4871-9919-cb0568055904
+  field_minutes:
+    -
+      value: 20
+  field_specialty:
+    -
+      entity: 02dce090-92df-467f-9070-0f964e90e496

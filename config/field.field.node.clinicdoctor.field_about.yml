@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_about
+    - node.type.clinicdoctor
+  module:
+    - text
+id: node.clinicdoctor.field_about
+field_name: field_about
+entity_type: node
+bundle: clinicdoctor
+label: About
+description: 'Their training, the languages they speak, who they see. The Clinic assistant reads it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

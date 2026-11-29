@@ -1,0 +1,29 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_requestkind
+field_name: field_requestkind
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: book
+      label: 'Book an appointment'
+    -
+      value: move
+      label: 'Move an appointment'
+    -
+      value: cancel
+      label: 'Cancel an appointment'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

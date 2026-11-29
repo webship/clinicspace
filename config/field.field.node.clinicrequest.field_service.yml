@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_service
+    - node.type.clinicrequest
+    - node.type.clinicservice
+id: node.clinicrequest.field_service
+field_name: field_service
+entity_type: node
+bundle: clinicrequest
+label: Service
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      clinicservice: clinicservice
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

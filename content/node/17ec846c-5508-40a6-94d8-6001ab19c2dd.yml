@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 17ec846c-5508-40a6-94d8-6001ab19c2dd
+  bundle: clinicpatient
+  default_langcode: en
+  depends:
+    75f96879-366a-4871-9919-cb0568055904: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Daniel Reyes'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /daniel-reyes
+      langcode: en
+  field_about:
+    -
+      value: '<p>Prefers a text message to a call. Works shifts: afternoons suit him best.</p>'
+      format: content_format
+  field_birthdate:
+    -
+      value: '1988-02-11'
+  field_doctor:
+    -
+      entity: 75f96879-366a-4871-9919-cb0568055904

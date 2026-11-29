@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 7ffb1d56-5be3-4dff-a3dc-29691fda879f
+  bundle: clinicspecialty
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Physiotherapy
+  weight:
+    -
+      value: 3
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

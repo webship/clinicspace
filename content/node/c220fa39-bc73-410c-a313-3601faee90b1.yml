@@ -1,0 +1,45 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c220fa39-bc73-410c-a313-3601faee90b1
+  bundle: clinicservice
+  default_langcode: en
+  depends:
+    7ffb1d56-5be3-4dff-a3dc-29691fda879f: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Physiotherapy session'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /physiotherapy-session
+      langcode: en
+  body:
+    -
+      value: '<p>With a visiting physiotherapist on Fridays. Wear comfortable clothes. Ask the front desk for the next free Friday.</p>'
+      format: content_format
+      summary: ''
+  field_minutes:
+    -
+      value: 45
+  field_specialty:
+    -
+      entity: 7ffb1d56-5be3-4dff-a3dc-29691fda879f
