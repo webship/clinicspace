@@ -49,15 +49,12 @@ config:
     system.theme:
       simpleConfigUpdate:
         default: gin
-    # The Clinic Space colors, and the toolbar at the top: the left of the
-    # page is the assistant's chat.
+    # The Clinic Space logo, colors and log-in page (Avatar Space), and the
+    # toolbar at the top: the left of the page is the guide's chat.
     gin.settings:
+      brandSpace: clinic
       simpleConfigUpdate:
         classic_toolbar: horizontal
-        preset_accent_color: custom
-        accent_color: '#075985'
-        preset_focus_color: custom
-        focus_color: '#0c4a6e'
     avatar_space.settings:
       simpleConfigUpdate:
         top_toolbar: true
