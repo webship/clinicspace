@@ -1,0 +1,14 @@
+{
+    "name": "drupal/clinicspace",
+    "description": "A private patient portal for a small clinic, with a calm clinic assistant avatar that helps with appointments and gives no medical advice. A Drupal CMS site template.",
+    "type": "drupal-recipe",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/clinicspace",
+    "support": {
+        "issues": "https://www.drupal.org/project/issues/clinicspace",
+        "source": "https://git.drupalcode.org/project/clinicspace"
+    },
+    "require": {
+        "drupal/core": "^11.4 || ^12"
+    }
+}
