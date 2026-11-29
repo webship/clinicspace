@@ -58,16 +58,16 @@ config:
     avatar_space.settings:
       simpleConfigUpdate:
         top_toolbar: true
-        # Patients see only their own records. A patient's profile and their
-        # appointments are seen by the staff ("View private people") and by the
-        # patient, through the accounts they list; an appointment request and the
-        # questions for the doctor are seen by the staff and the patient who wrote
-        # them. No patient sees another patient.
-        private_people:
-          - clinicpatient
-          - clinicappointment
-          - clinicrequest
-          - clinicquestions
+      # Patients see only their own records. A patient's profile and their
+      # appointments are seen by the staff ("View private people") and by the
+      # patient, through the accounts they list; an appointment request and the
+      # questions for the doctor are seen by the staff and the patient who wrote
+      # them. No patient sees another patient.
+      addPrivatePeople:
+        - clinicpatient
+        - clinicappointment
+        - clinicrequest
+        - clinicquestions
     system.site:
       simpleConfigUpdate:
         # The front page is the dashboard of the person who is logged in.

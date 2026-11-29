@@ -97,7 +97,7 @@ A patient never changes an appointment directly: they ask, and the front desk an
 
 A person can be a patient here and a parent or a member in other spaces. The role names of Clinic Space are its own (`clinicmanager`, `doctor`, `nurse`, `receptionist`, `clinicpatient`), and so are its content types, views and dashboards (`clinic…`), so it can be applied to a site that already has another space. The link between spaces, where a parent in Family Space sees their child's appointments here, is planned in [Avatar Space](https://www.drupal.org/project/avatar_space) and is not part of this template yet.
 
-When a second space is applied to a site (`drush recipe`), the last one sets the colors and the list of private content types. Put the private content types of every space back in `avatar_space.settings` (`private_people`; for this space: `clinicpatient`, `clinicappointment`, `clinicrequest` and `clinicquestions`), rebuild the content permissions, and choose which guide's chat block to show: until Avatar Space adds to that list itself, this step is needed to keep each space's people private.
+When a second space is applied to a site (`drush recipe`), the last one sets the colors, and each space adds its private content types to Avatar Space's list (`addPrivatePeople`), so the people of every space stay private. Rebuild the content permissions after it, and choose which guide's chat block to show.
 
 ## Install
 
