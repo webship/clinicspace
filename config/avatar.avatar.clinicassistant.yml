@@ -13,6 +13,82 @@ dependencies:
     - ai_avatar
 third_party_settings:
   ai_avatar:
+    actions:
+      -
+        id: request_appointment
+        label: 'Ask for an appointment, or to move one'
+        operation: create
+        bundle: clinicrequest
+        roles:
+          - clinicpatient
+        fields:
+          - field_requestkind
+          - field_service
+          - field_doctor
+          - field_preferred
+          - field_appointment
+        user_field: ''
+      -
+        id: prepare_questions
+        label: 'Prepare questions for the doctor'
+        operation: create
+        bundle: clinicquestions
+        roles:
+          - clinicpatient
+        fields:
+          - body
+          - field_appointment
+        user_field: ''
+      -
+        id: book_appointment
+        label: 'Book an appointment'
+        operation: create
+        bundle: clinicappointment
+        roles:
+          - receptionist
+          - clinicmanager
+        fields:
+          - body
+          - field_patient
+          - field_doctor
+          - field_service
+          - field_when
+        user_field: ''
+      -
+        id: update_appointment
+        label: 'Move or update an appointment'
+        operation: update
+        bundle: clinicappointment
+        roles:
+          - receptionist
+          - nurse
+          - doctor
+          - clinicmanager
+        fields:
+          - field_when
+          - field_apptstatus
+        user_field: ''
+      -
+        id: handle_request
+        label: 'Answer a request'
+        operation: update
+        bundle: clinicrequest
+        roles:
+          - receptionist
+          - clinicmanager
+        fields:
+          - field_requeststatus
+        user_field: ''
+      -
+        id: clinic_notice
+        label: 'Post a clinic notice'
+        operation: create
+        bundle: clinicnotice
+        roles:
+          - clinicmanager
+        fields:
+          - body
+        user_field: ''
     speech:
       provider_model: elevenlabs__eleven_multilingual_v2
       voice: 'Rajab Natshah - Tech Explainer :: flyp4UeUiVSc0DghIDli'
