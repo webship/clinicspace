@@ -1,0 +1,38 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1dfaecc7-6312-5566-916b-60deac289588
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    c4a51544-be48-5649-913c-fb2879908239: node
+    34d4b4c5-82e3-4882-8b53-7e0eae3cf745: node
+    c220fa39-bc73-410c-a313-3601faee90b1: node
+    0f007d3c-1ea1-5a22-92ac-0618f630beac: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'Physiotherapy session: Yara Haddad'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_patient:
+    - entity: c4a51544-be48-5649-913c-fb2879908239
+  field_doctor:
+    - entity: 34d4b4c5-82e3-4882-8b53-7e0eae3cf745
+  field_service:
+    - entity: c220fa39-bc73-410c-a313-3601faee90b1
+  field_when:
+    - value: '2027-01-12T11:00:00'
+  field_apptstatus:
+    - value: booked
+  field_account:
+    - entity: 0f007d3c-1ea1-5a22-92ac-0618f630beac

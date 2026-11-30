@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 43cb3bae-8848-52e2-bc44-a50afb1f00f0
+  bundle: clinicdoctor
+  default_langcode: en
+  depends:
+    e360e121-a36b-4f05-a070-bef4bc7620cb: taxonomy_term
+    2056be04-1acc-577f-b385-ad3499ec6fc5: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dr Lisa Tran
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_specialty:
+    - entity: e360e121-a36b-4f05-a070-bef4bc7620cb
+  field_hours:
+    - value: Mon–Thu 9:00–17:00
+  field_account:
+    - entity: 2056be04-1acc-577f-b385-ad3499ec6fc5
+  field_about:
+    - value: <p>Dentistry.</p>
+      format: content_format

@@ -1,0 +1,38 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f290adc1-6e5c-50ef-a003-3d9dc3bd574e
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    e0be23ee-0fea-5e16-b797-4ec17589b751: node
+    b99c4c15-b779-4f5e-aea8-5fd918f77f16: node
+    8b062a1f-99a6-428c-a34c-e713ed66e323: node
+    c1ec4d26-ea69-5693-ace1-b6d5652cf2b9: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'Dental check-up and cleaning: Anna Kowalski'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_patient:
+    - entity: e0be23ee-0fea-5e16-b797-4ec17589b751
+  field_doctor:
+    - entity: b99c4c15-b779-4f5e-aea8-5fd918f77f16
+  field_service:
+    - entity: 8b062a1f-99a6-428c-a34c-e713ed66e323
+  field_when:
+    - value: '2027-01-11T10:00:00'
+  field_apptstatus:
+    - value: booked
+  field_account:
+    - entity: c1ec4d26-ea69-5693-ace1-b6d5652cf2b9

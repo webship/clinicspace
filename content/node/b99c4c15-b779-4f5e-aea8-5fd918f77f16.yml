@@ -6,39 +6,31 @@ _meta:
   default_langcode: en
   depends:
     e91941f8-4775-4e4e-9d5c-111b490f4556: taxonomy_term
+    d85214dd-b3a0-522d-a9d8-04d2e07ffe9a: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Dr Marcus Hale'
+    - value: Dr Marcus Hale
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /dr-marcus-hale
+    - alias: /dr-marcus-hale
       langcode: en
   field_about:
-    -
-      value: "<p>Children's doctor. Sees babies and children up to 14, with a parent or caregiver.</p>"
+    - value: <p>Children's doctor. Sees babies and children up to 14, with a parent or caregiver.</p>
       format: content_format
   field_hours:
-    -
-      value: 'Monday, Wednesday and Friday, 10:00 to 17:00'
+    - value: Monday, Wednesday and Friday, 10:00 to 17:00
   field_specialty:
-    -
-      entity: e91941f8-4775-4e4e-9d5c-111b490f4556
+    - entity: e91941f8-4775-4e4e-9d5c-111b490f4556
+  field_account:
+    - entity: d85214dd-b3a0-522d-a9d8-04d2e07ffe9a

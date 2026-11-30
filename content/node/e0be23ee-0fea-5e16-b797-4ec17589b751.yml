@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e0be23ee-0fea-5e16-b797-4ec17589b751
+  bundle: clinicpatient
+  default_langcode: en
+  depends:
+    b99c4c15-b779-4f5e-aea8-5fd918f77f16: node
+    c1ec4d26-ea69-5693-ace1-b6d5652cf2b9: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Anna Kowalski
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_birthdate:
+    - value: '1992-11-19'
+  field_doctor:
+    - entity: b99c4c15-b779-4f5e-aea8-5fd918f77f16
+  field_account:
+    - entity: c1ec4d26-ea69-5693-ace1-b6d5652cf2b9
+  field_about:
+    - value: <p>Patient of the clinic.</p>
+      format: content_format

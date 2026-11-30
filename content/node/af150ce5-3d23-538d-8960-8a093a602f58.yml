@@ -1,0 +1,38 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: af150ce5-3d23-538d-8960-8a093a602f58
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    afaa3df7-4640-578a-a1ca-18dd7837f3db: node
+    75f96879-366a-4871-9919-cb0568055904: node
+    1ed26a5b-575a-4b94-87cf-8737a5469d4a: node
+    fdea573e-9003-51e9-ae86-b9895e404ab9: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'Child check-up: Jack Wilson'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_patient:
+    - entity: afaa3df7-4640-578a-a1ca-18dd7837f3db
+  field_doctor:
+    - entity: 75f96879-366a-4871-9919-cb0568055904
+  field_service:
+    - entity: 1ed26a5b-575a-4b94-87cf-8737a5469d4a
+  field_when:
+    - value: '2027-01-15T14:00:00'
+  field_apptstatus:
+    - value: booked
+  field_account:
+    - entity: fdea573e-9003-51e9-ae86-b9895e404ab9

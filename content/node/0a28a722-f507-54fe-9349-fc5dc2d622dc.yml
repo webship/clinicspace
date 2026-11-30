@@ -1,0 +1,38 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0a28a722-f507-54fe-9349-fc5dc2d622dc
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    d2b9d924-4a8c-5ac4-8013-cbc3b198acba: node
+    75f96879-366a-4871-9919-cb0568055904: node
+    1ed26a5b-575a-4b94-87cf-8737a5469d4a: node
+    bc24f318-6ffe-5270-879d-5fe30e05bbc7: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'Child check-up: Samir Nasser'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_patient:
+    - entity: d2b9d924-4a8c-5ac4-8013-cbc3b198acba
+  field_doctor:
+    - entity: 75f96879-366a-4871-9919-cb0568055904
+  field_service:
+    - entity: 1ed26a5b-575a-4b94-87cf-8737a5469d4a
+  field_when:
+    - value: '2027-01-10T09:00:00'
+  field_apptstatus:
+    - value: booked
+  field_account:
+    - entity: bc24f318-6ffe-5270-879d-5fe30e05bbc7

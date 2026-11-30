@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: fdea573e-9003-51e9-ae86-b9895e404ab9
+  default_langcode: en
+default:
+  name:
+    - value: jack.wilson
+  mail:
+    - value: jack.wilson@example.com
+  init:
+    - value: jack.wilson@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clinicpatient

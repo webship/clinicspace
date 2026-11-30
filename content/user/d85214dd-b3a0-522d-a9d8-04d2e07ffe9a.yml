@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: d85214dd-b3a0-522d-a9d8-04d2e07ffe9a
+  default_langcode: en
+default:
+  name:
+    - value: marcus.hale
+  mail:
+    - value: marcus.hale@example.com
+  init:
+    - value: marcus.hale@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: doctor

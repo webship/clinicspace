@@ -1,0 +1,38 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f2e426dd-105e-5d6c-9963-4d1b8a600d02
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    f0becd30-54e0-5d29-a30d-3c9475937be4: node
+    43cb3bae-8848-52e2-bc44-a50afb1f00f0: node
+    6233f4ad-60b8-473d-84ac-319986cb21e9: node
+    53bd1ee6-d517-5f74-90f3-a950e7d1593b: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'General check-up: Mona Fathi'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_patient:
+    - entity: f0becd30-54e0-5d29-a30d-3c9475937be4
+  field_doctor:
+    - entity: 43cb3bae-8848-52e2-bc44-a50afb1f00f0
+  field_service:
+    - entity: 6233f4ad-60b8-473d-84ac-319986cb21e9
+  field_when:
+    - value: '2027-01-14T13:00:00'
+  field_apptstatus:
+    - value: booked
+  field_account:
+    - entity: 53bd1ee6-d517-5f74-90f3-a950e7d1593b

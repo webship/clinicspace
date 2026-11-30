@@ -6,39 +6,31 @@ _meta:
   default_langcode: en
   depends:
     02dce090-92df-467f-9070-0f964e90e496: taxonomy_term
+    6db83f12-ef36-5f05-8ba9-f03e524401f4: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Dr Elena Park'
+    - value: Dr Elena Park
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /dr-elena-park
+    - alias: /dr-elena-park
       langcode: en
   field_about:
-    -
-      value: '<p>Family doctor. Sees adults and teenagers. Speaks English and Spanish.</p>'
+    - value: <p>Family doctor. Sees adults and teenagers. Speaks English and Spanish.</p>
       format: content_format
   field_hours:
-    -
-      value: 'Monday to Thursday, 9:00 to 15:00'
+    - value: Monday to Thursday, 9:00 to 15:00
   field_specialty:
-    -
-      entity: 02dce090-92df-467f-9070-0f964e90e496
+    - entity: 02dce090-92df-467f-9070-0f964e90e496
+  field_account:
+    - entity: 6db83f12-ef36-5f05-8ba9-f03e524401f4

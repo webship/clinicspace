@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 2056be04-1acc-577f-b385-ad3499ec6fc5
+  default_langcode: en
+default:
+  name:
+    - value: lisa.tran
+  mail:
+    - value: lisa.tran@example.com
+  init:
+    - value: lisa.tran@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: doctor

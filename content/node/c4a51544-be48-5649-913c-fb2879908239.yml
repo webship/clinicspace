@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c4a51544-be48-5649-913c-fb2879908239
+  bundle: clinicpatient
+  default_langcode: en
+  depends:
+    34d4b4c5-82e3-4882-8b53-7e0eae3cf745: node
+    0f007d3c-1ea1-5a22-92ac-0618f630beac: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Yara Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_birthdate:
+    - value: '2015-03-08'
+  field_doctor:
+    - entity: 34d4b4c5-82e3-4882-8b53-7e0eae3cf745
+  field_account:
+    - entity: 0f007d3c-1ea1-5a22-92ac-0618f630beac
+  field_about:
+    - value: <p>Patient of the clinic.</p>
+      format: content_format

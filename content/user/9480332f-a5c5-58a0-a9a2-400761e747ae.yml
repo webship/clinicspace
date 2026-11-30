@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 9480332f-a5c5-58a0-a9a2-400761e747ae
+  default_langcode: en
+default:
+  name:
+    - value: lena.vogel
+  mail:
+    - value: lena.vogel@example.com
+  init:
+    - value: lena.vogel@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: receptionist

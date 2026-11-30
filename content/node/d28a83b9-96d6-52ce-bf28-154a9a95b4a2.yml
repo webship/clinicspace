@@ -1,0 +1,38 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d28a83b9-96d6-52ce-bf28-154a9a95b4a2
+  bundle: clinicappointment
+  default_langcode: en
+  depends:
+    bc04de7e-7ef1-5171-a785-db4c04af83a1: node
+    4c26e20c-a5a1-5783-835d-049fb0b8244e: node
+    de086bb3-6dde-4010-ade6-11bcf5071921: node
+    c2f22c3f-5f32-5134-a956-aaa9e1827661: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'Vaccination: Peter Brown'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_patient:
+    - entity: bc04de7e-7ef1-5171-a785-db4c04af83a1
+  field_doctor:
+    - entity: 4c26e20c-a5a1-5783-835d-049fb0b8244e
+  field_service:
+    - entity: de086bb3-6dde-4010-ade6-11bcf5071921
+  field_when:
+    - value: '2027-01-13T12:00:00'
+  field_apptstatus:
+    - value: booked
+  field_account:
+    - entity: c2f22c3f-5f32-5134-a956-aaa9e1827661

@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4c26e20c-a5a1-5783-835d-049fb0b8244e
+  bundle: clinicdoctor
+  default_langcode: en
+  depends:
+    e91941f8-4775-4e4e-9d5c-111b490f4556: taxonomy_term
+    9738930a-07e7-5741-9281-7c5ffea93ba1: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dr Amir Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_specialty:
+    - entity: e91941f8-4775-4e4e-9d5c-111b490f4556
+  field_hours:
+    - value: Mon–Thu 9:00–17:00
+  field_account:
+    - entity: 9738930a-07e7-5741-9281-7c5ffea93ba1
+  field_about:
+    - value: <p>Pediatrics.</p>
+      format: content_format

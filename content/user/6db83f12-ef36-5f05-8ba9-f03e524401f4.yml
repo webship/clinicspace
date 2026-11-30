@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 6db83f12-ef36-5f05-8ba9-f03e524401f4
+  default_langcode: en
+default:
+  name:
+    - value: elena.park
+  mail:
+    - value: elena.park@example.com
+  init:
+    - value: elena.park@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: doctor

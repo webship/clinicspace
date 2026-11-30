@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f0becd30-54e0-5d29-a30d-3c9475937be4
+  bundle: clinicpatient
+  default_langcode: en
+  depends:
+    43cb3bae-8848-52e2-bc44-a50afb1f00f0: node
+    53bd1ee6-d517-5f74-90f3-a950e7d1593b: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Mona Fathi
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_birthdate:
+    - value: '1988-01-30'
+  field_doctor:
+    - entity: 43cb3bae-8848-52e2-bc44-a50afb1f00f0
+  field_account:
+    - entity: 53bd1ee6-d517-5f74-90f3-a950e7d1593b
+  field_about:
+    - value: <p>Patient of the clinic.</p>
+      format: content_format

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 5b7f3497-426d-5c57-b5a7-694438fea08d
+  default_langcode: en
+default:
+  name:
+    - value: karim.aziz
+  mail:
+    - value: karim.aziz@example.com
+  init:
+    - value: karim.aziz@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: receptionist

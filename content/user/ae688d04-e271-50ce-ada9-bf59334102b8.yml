@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: ae688d04-e271-50ce-ada9-bf59334102b8
+  default_langcode: en
+default:
+  name:
+    - value: grace.okafor
+  mail:
+    - value: grace.okafor@example.com
+  init:
+    - value: grace.okafor@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clinicpatient

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: bc24f318-6ffe-5270-879d-5fe30e05bbc7
+  default_langcode: en
+default:
+  name:
+    - value: samir.nasser
+  mail:
+    - value: samir.nasser@example.com
+  init:
+    - value: samir.nasser@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clinicpatient

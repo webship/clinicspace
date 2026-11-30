@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 9862b9b6-58bb-50de-966a-610fa885b5b9
+  default_langcode: en
+default:
+  name:
+    - value: ben.okoro
+  mail:
+    - value: ben.okoro@example.com
+  init:
+    - value: ben.okoro@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: nurse

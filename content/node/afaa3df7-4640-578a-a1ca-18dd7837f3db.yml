@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: afaa3df7-4640-578a-a1ca-18dd7837f3db
+  bundle: clinicpatient
+  default_langcode: en
+  depends:
+    75f96879-366a-4871-9919-cb0568055904: node
+    fdea573e-9003-51e9-ae86-b9895e404ab9: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Jack Wilson
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_birthdate:
+    - value: '2019-09-12'
+  field_doctor:
+    - entity: 75f96879-366a-4871-9919-cb0568055904
+  field_account:
+    - entity: fdea573e-9003-51e9-ae86-b9895e404ab9
+  field_about:
+    - value: <p>Patient of the clinic.</p>
+      format: content_format

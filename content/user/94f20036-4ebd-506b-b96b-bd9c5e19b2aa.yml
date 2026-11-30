@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 94f20036-4ebd-506b-b96b-bd9c5e19b2aa
+  default_langcode: en
+default:
+  name:
+    - value: theo.reyes
+  mail:
+    - value: theo.reyes@example.com
+  init:
+    - value: theo.reyes@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clinicpatient

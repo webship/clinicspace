@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: c2f22c3f-5f32-5134-a956-aaa9e1827661
+  default_langcode: en
+default:
+  name:
+    - value: peter.brown
+  mail:
+    - value: peter.brown@example.com
+  init:
+    - value: peter.brown@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clinicpatient

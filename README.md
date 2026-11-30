@@ -67,6 +67,19 @@ avatar and its AI: the chat is shown only to people who are logged in.
 
 The guide is how the space works, so its chat loads without asking: the template sets the consent for it in Klaro, the consent manager of Drupal CMS. If your rules ask for consent first, change the *Deepchat* service under *Configuration > Klaro*.
 
+## Demo content
+
+The template comes with a clinic to try it with: doctors, nurses, the front desk and the clinic manager, services, patients with their appointments, requests and notices.
+
+Test users, with no password: log in as one with `drush uli NAME`, or set a
+password first. Delete them, or block them, before the site goes live.
+
+- Patients: `anna.kowalski`, `daniel.reyes`, `grace.okafor`, `jack.wilson`, `mona.fathi`, `peter.brown`, `samir.nasser`, `theo.reyes`, `yara.haddad`
+- Doctors: `amir.haddad`, `elena.park`, `lisa.tran`, `marcus.hale`, `sofia.brandt`
+- Front desk: `karim.aziz`, `lena.vogel`
+- Nurses: `ben.okoro`, `nadia.saleh`
+- Clinic manager: `helen.price`
+
 ## Avatar Agent
 
 The Clinic assistant is meant to do the portal's small jobs by voice, with almost no keyboard or mouse: it listens for its name, keeps listening, and looks through the camera only when asked. Each action is a plain change of the clinic's content that the person may also make by hand, and it asks for a yes first. The action tools come with [AI Avatar](https://www.drupal.org/project/ai_avatar); this template brings the content types, the fields and the permissions they need.

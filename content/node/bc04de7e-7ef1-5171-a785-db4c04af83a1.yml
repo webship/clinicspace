@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bc04de7e-7ef1-5171-a785-db4c04af83a1
+  bundle: clinicpatient
+  default_langcode: en
+  depends:
+    4c26e20c-a5a1-5783-835d-049fb0b8244e: node
+    c2f22c3f-5f32-5134-a956-aaa9e1827661: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Peter Brown
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_birthdate:
+    - value: '1958-07-27'
+  field_doctor:
+    - entity: 4c26e20c-a5a1-5783-835d-049fb0b8244e
+  field_account:
+    - entity: c2f22c3f-5f32-5134-a956-aaa9e1827661
+  field_about:
+    - value: <p>Patient of the clinic.</p>
+      format: content_format

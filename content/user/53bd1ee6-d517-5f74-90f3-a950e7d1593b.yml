@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 53bd1ee6-d517-5f74-90f3-a950e7d1593b
+  default_langcode: en
+default:
+  name:
+    - value: mona.fathi
+  mail:
+    - value: mona.fathi@example.com
+  init:
+    - value: mona.fathi@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clinicpatient

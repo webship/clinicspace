@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0f007d3c-1ea1-5a22-92ac-0618f630beac
+  default_langcode: en
+default:
+  name:
+    - value: yara.haddad
+  mail:
+    - value: yara.haddad@example.com
+  init:
+    - value: yara.haddad@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clinicpatient
