@@ -4,20 +4,35 @@ dependencies:
   config:
     - display_builder.profile.default
   module:
+    - avatar_space
     - ui_patterns
 id: clinicdoctor
 admin_label: Doctor
-category: 'Clinic Space'
+category: Clinic Space
 frontend: false
 weight: -8
 profile: default
 sources:
-  -
-    node_id: clinicdoctor_layout
+  - node_id: clinicdoctor_space_cards
+    source_id: block
+    source:
+      plugin_id: webdashboard_item:space_cards
+      webdashboard_item:space_cards:
+        label: ''
+        label_display: '0'
+        links:
+          clinicappointment: /clinic
+          clinicnotice: /clinic/notices
+          clinicquestions: /clinic/questions
+          clinicrequest: /clinic/requests
+          clinicservice: /clinic/services
+          clinicdoctor: /clinic/doctors
+          clinicpatient: /clinic/patients
+  - node_id: clinicdoctor_layout
     source_id: component
     source:
       component:
-        component_id: 'webdashboard:dashboard_two_one'
+        component_id: webdashboard:dashboard_two_one
         props:
           reverse:
             source_id: checkbox
@@ -26,50 +41,45 @@ sources:
         slots:
           one:
             sources:
-              -
-                node_id: clinicdoctor_welcome
+              - node_id: clinicdoctor_welcome
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:welcome'
-                  'webdashboard_item:welcome':
+                  plugin_id: webdashboard_item:welcome
+                  webdashboard_item:welcome:
                     label: ''
                     label_display: '0'
           two:
             sources:
-              -
-                node_id: clinicdoctor_add
+              - node_id: clinicdoctor_add
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:add_content_menu'
-                  'webdashboard_item:add_content_menu':
+                  plugin_id: webdashboard_item:add_content_menu
+                  webdashboard_item:add_content_menu:
                     label: Add
                     label_display: visible
-              -
-                node_id: clinicdoctor_clinicnotices_embed_1
+              - node_id: clinicdoctor_clinicnotices_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
                     label: Notices
                     label_display: visible
-                    view: 'clinicnotices:embed_1'
+                    view: clinicnotices:embed_1
           three:
             sources:
-              -
-                node_id: clinicdoctor_clinicappointments_embed_mine
+              - node_id: clinicdoctor_clinicappointments_embed_mine
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'My appointments'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: My appointments
                     label_display: visible
-                    view: 'clinicappointments:embed_mine'
-              -
-                node_id: clinicdoctor_clinicquestions_embed_1
+                    view: clinicappointments:embed_mine
+              - node_id: clinicdoctor_clinicquestions_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'Questions for the doctor'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: Questions for the doctor
                     label_display: visible
-                    view: 'clinicquestions:embed_1'
+                    view: clinicquestions:embed_1
