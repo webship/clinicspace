@@ -137,7 +137,7 @@ page (on a phone, in the page).
 ## The Clinic assistant
 
 The Clinic assistant is the face, voice and eyes of the Drupal AI chatbot (DeepChat
-with the Avatar chat processor of [AI Avatar](https://www.drupal.org/project/ai_avatar)): Lulu the nurse of the [Avatar](https://www.drupal.org/project/avatar) module, in teal scrubs and a white cap with a red cross.
+with the Avatar chat processor of [AI Avatar](https://www.drupal.org/project/ai_avatar)): the clinic's nurse drop of [Avatar Space](https://www.drupal.org/project/avatar_space), a friend of the Druplicon in a white cap with a plus, as a boy or a girl.
 Its mind is the site's default Drupal AI chat model: choose a provider and a
 model in *Configuration » AI » AI Settings* (or pick one on the avatar's page
 at *Structure » Avatars*).
