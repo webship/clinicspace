@@ -123,6 +123,7 @@ abilities:
   memories: false
   memory_review: true
   memory_days: 0
+  browser: true
 knowledge:
   bundles:
     - clinicappointment
