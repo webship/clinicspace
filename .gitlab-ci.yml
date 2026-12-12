@@ -148,6 +148,9 @@ variables:
     - composer --working-dir=$_BUILD_DIR require --dev --update-with-all-dependencies --no-interaction --no-progress "drush/drush:^15@RC"
     # `dr install` prints the password of the first account: keep it out of the log.
     - set -o pipefail && php $_BUILD_DIR/vendor/bin/dr install $INSTALL_PROFILE --site-name="Clinic Space" --password="$(openssl rand -hex 12)" -n | grep -viE "pass|/user/reset"
+    # `dr install` takes no answers for the installer forms: apply the site template the
+    # installer would have added.
+    - php $_BUILD_DIR/vendor/bin/dr recipe:apply $_BUILD_DIR/recipes/clinicspace -n
     # The accounts get random passwords, kept in this job's environment only:
     # the webmaster, an account without a role of the space, and one a role.
     - export WEBMASTER_USER=webmaster WEBMASTER_PASS=$(openssl rand -hex 12) AUTHENTICATED_USER_USER=authenticated_user AUTHENTICATED_USER_PASS=$(openssl rand -hex 12)
