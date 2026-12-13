@@ -38,7 +38,6 @@ default:
     -
       value: '<p>Come 10 minutes early. Bring your identity card and the list of your medicines.</p>'
       format: content_format
-      summary: ''
   field_apptstatus:
     -
       value: booked

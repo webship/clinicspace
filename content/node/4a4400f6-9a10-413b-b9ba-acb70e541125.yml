@@ -34,4 +34,3 @@ default:
     -
       value: '<p>Seasonal vaccinations without an appointment on Saturday 6 February, 9:00 to 13:00. Bring your vaccination card.</p>'
       format: content_format
-      summary: ''

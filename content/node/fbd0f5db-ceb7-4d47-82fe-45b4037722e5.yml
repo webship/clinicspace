@@ -38,7 +38,6 @@ default:
     -
       value: "<p>Bring Theo's health booklet.</p>"
       format: content_format
-      summary: ''
   field_apptstatus:
     -
       value: booked

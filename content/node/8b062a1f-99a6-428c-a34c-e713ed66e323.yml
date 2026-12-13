@@ -37,7 +37,6 @@ default:
     -
       value: '<p>A check of the teeth and gums, and a cleaning. Brush before you come.</p>'
       format: content_format
-      summary: ''
   field_doctors:
     -
       entity: 34d4b4c5-82e3-4882-8b53-7e0eae3cf745

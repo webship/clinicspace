@@ -34,4 +34,3 @@ default:
     -
       value: '<p>The clinic is open Monday to Friday, 8:30 to 17:30. The front desk answers the phone from 8:30 to 16:30. In an emergency, call the emergency number.</p>'
       format: content_format
-      summary: ''

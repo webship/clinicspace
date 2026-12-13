@@ -37,7 +37,6 @@ default:
     -
       value: '<p>A talk with the doctor and a routine check. Bring your identity card and a list of the medicines you take.</p>'
       format: content_format
-      summary: ''
   field_doctors:
     -
       entity: 75f96879-366a-4871-9919-cb0568055904

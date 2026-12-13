@@ -38,7 +38,6 @@ default:
     -
       value: '<p>Moved from 19 January at your request.</p>'
       format: content_format
-      summary: ''
   field_apptstatus:
     -
       value: moved
