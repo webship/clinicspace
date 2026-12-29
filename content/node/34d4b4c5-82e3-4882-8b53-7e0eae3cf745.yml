@@ -27,7 +27,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Dentist. Check-ups and cleaning for the whole family. Speaks English and German.</p>
-      format: content_format
+      format: basic_html
   field_hours:
     - value: Tuesday and Thursday, 9:00 to 16:00
   field_specialty:

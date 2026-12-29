@@ -37,7 +37,7 @@ default:
   body:
     -
       value: '<p>Ground floor room. Bring your vaccination card.</p>'
-      format: content_format
+      format: basic_html
   field_apptstatus:
     -
       value: booked

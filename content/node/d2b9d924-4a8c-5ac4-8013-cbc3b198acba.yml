@@ -30,4 +30,4 @@ default:
     - entity: bc24f318-6ffe-5270-879d-5fe30e05bbc7
   field_about:
     - value: <p>Patient of the clinic.</p>
-      format: content_format
+      format: basic_html

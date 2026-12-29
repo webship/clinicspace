@@ -27,7 +27,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Family doctor. Sees adults and teenagers. Speaks English and Spanish.</p>
-      format: content_format
+      format: basic_html
   field_hours:
     - value: Monday to Thursday, 9:00 to 15:00
   field_specialty:

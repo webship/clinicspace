@@ -37,7 +37,7 @@ default:
   body:
     -
       value: '<p>Bring your vaccination card. Plan to stay 15 minutes after the vaccination.</p>'
-      format: content_format
+      format: basic_html
   field_doctors:
     -
       entity: 75f96879-366a-4871-9919-cb0568055904

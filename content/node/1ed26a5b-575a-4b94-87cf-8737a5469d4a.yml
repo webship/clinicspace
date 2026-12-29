@@ -36,7 +36,7 @@ default:
   body:
     -
       value: "<p>A routine check of a child's growth and development. Bring the child's health booklet. A parent or caregiver stays with the child.</p>"
-      format: content_format
+      format: basic_html
   field_doctors:
     -
       entity: b99c4c15-b779-4f5e-aea8-5fd918f77f16

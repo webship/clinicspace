@@ -35,7 +35,7 @@ default:
   body:
     -
       value: '<p>With a visiting physiotherapist on Fridays. Wear comfortable clothes. Ask the front desk for the next free Friday.</p>'
-      format: content_format
+      format: basic_html
   field_minutes:
     -
       value: 45

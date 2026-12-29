@@ -37,7 +37,7 @@ default:
   body:
     -
       value: '<p>Next check-up in six months.</p>'
-      format: content_format
+      format: basic_html
   field_apptstatus:
     -
       value: done

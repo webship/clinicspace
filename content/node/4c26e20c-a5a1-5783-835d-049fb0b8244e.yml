@@ -30,4 +30,4 @@ default:
     - entity: 9738930a-07e7-5741-9281-7c5ffea93ba1
   field_about:
     - value: <p>Pediatrics.</p>
-      format: content_format
+      format: basic_html

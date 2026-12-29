@@ -30,4 +30,4 @@ default:
     - entity: 2056be04-1acc-577f-b385-ad3499ec6fc5
   field_about:
     - value: <p>Dentistry.</p>
-      format: content_format
+      format: basic_html

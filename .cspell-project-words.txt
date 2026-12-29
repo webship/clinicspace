@@ -36,7 +36,6 @@ ginclinicchat
 haddad
 infobars
 karim
-klaro
 kowalski
 Natshah
 nodesource

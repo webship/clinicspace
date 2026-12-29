@@ -33,4 +33,4 @@ default:
   body:
     -
       value: '<p>The clinic is closed on 1 January and opens again on Monday 4 January.</p>'
-      format: content_format
+      format: basic_html

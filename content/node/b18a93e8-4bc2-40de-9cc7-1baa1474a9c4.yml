@@ -35,7 +35,7 @@ default:
   body:
     -
       value: '<ul><li>Which vaccinations are due this year?</li><li>Is his sleep enough for his age?</li><li>When should we come next?</li></ul>'
-      format: content_format
+      format: basic_html
   field_appointment:
     -
       entity: fbd0f5db-ceb7-4d47-82fe-45b4037722e5
