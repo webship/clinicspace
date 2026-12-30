@@ -75,7 +75,7 @@ avatar and its AI: the chat is shown only to people who are logged in.
 
 The template comes with a clinic to try it with: doctors, nurses, the front desk and the clinic manager, services, patients with their appointments, requests and notices.
 
-Test users, with no password: log in as one with `drush uli NAME`, or set a
+Test users, with no password: log in as one with `vendor/bin/dr user:login --name=NAME`, or set a
 password first. Delete them, or block them, before the site goes live.
 
 - Patients: `anna.kowalski`, `daniel.reyes`, `grace.okafor`, `jack.wilson`, `mona.fathi`, `peter.brown`, `samir.nasser`, `theo.reyes`, `yara.haddad`
@@ -114,11 +114,11 @@ A patient never changes an appointment directly: they ask, and the front desk an
 
 A person can be a patient here and a parent or a member in other spaces. The role names of Clinic Space are its own (`clinicmanager`, `doctor`, `nurse`, `receptionist`, `clinicpatient`), and so are its content types, views and dashboards (`clinic…`), so it can be applied to a site that already has another space. The link between spaces, where a parent in Family Space sees their child's appointments here, is planned in [Avatar Space](https://www.drupal.org/project/avatar_space) and is not part of this template yet.
 
-When a second space is applied to a site (`drush recipe`), the last one sets the colors, and each space adds its private content types to Avatar Space's list (`addPrivatePeople`), so the people of every space stay private. Rebuild the content permissions after it, and choose which guide's chat block to show.
+When a second space is applied to a site (`vendor/bin/dr recipe:apply`), the last one sets the colors, and each space adds its private content types to Avatar Space's list (`addPrivatePeople`), so the people of every space stay private. Rebuild the content permissions after it, and choose which guide's chat block to show.
 
 ## Install
 
-Clinic Space installs on Drupal core, or on the [Website](https://www.drupal.org/project/website)
+Clinic Space installs on Drupal core 11.5 or 12, or on the [Website](https://www.drupal.org/project/website)
 project template (`drupal/website`); it can also be chosen in the Drupal CMS
 installer. Until its
 modules have stable releases, the template comes from its development release,
@@ -132,8 +132,25 @@ composer create-project drupal/recommended-project my-space
 cd my-space
 composer config minimum-stability dev
 composer config prefer-stable true
-composer require drupal/clinicspace:1.0.x-dev drush/drush
-vendor/bin/drush site:install ../recipes/clinicspace
+composer require drupal/clinicspace:1.0.x-dev
+```
+
+On Drupal 12, some contrib modules of the space have no Drupal 12 release
+yet: take them as the Website project template does, with Composer Drupal
+Lenient and Webship Patches, before the `composer require` above:
+
+```bash
+composer config --json extra.drupal-lenient.allowed-list '["drupal/ai_provider_anthropic","drupal/ai_provider_openai","drupal/field_group","drupal/gemini_provider","drupal/grok","drupal/smart_trim","drupal/webform"]'
+composer require mglaman/composer-drupal-lenient webship/patches
+```
+
+Then install Drupal with the Minimal profile (in the browser, or on Drupal
+11.5 with Drush 13: `composer require drush/drush:^13` and
+`vendor/bin/drush site:install minimal`) and apply the template with
+Drupal's own command line:
+
+```bash
+vendor/bin/dr recipe:apply ../recipes/clinicspace
 ```
 
 On Website, choose **Clinic Space** among the site templates of the Webship
@@ -146,12 +163,11 @@ composer require drupal/clinicspace:1.0.x-dev
 vendor/bin/drush site:install webship installer_site_template_form.add_ons=clinicspace
 ```
 
-On Drupal core, the recipe path of `site:install` is relative to the Drupal
-root (`web/`).
+The recipe path of `recipe:apply` is relative to the Drupal root (`web/`).
 
-The site opens in Gin, front and back, in the clinic's colors, with
-the toolbar at the top and the Clinic assistant's chat docked on the left of every
-page (on a phone, in the page).
+The site opens in Default Admin, Drupal core's administration theme, front
+and back, in the clinic's colors, with the Navigation sidebar and the Clinic assistant's chat docked beside it on
+every page (on a phone, in the page).
 
 ## The Clinic assistant
 
@@ -174,7 +190,7 @@ at *Structure » Avatars*).
 
 The guide's chat needs one chat provider of Drupal AI. The template brings
 these with Composer, and installs none of them, so pick one under
-*Extend* (or `drush en <module>`), add its key under *Configuration > System >
+*Extend* (or `vendor/bin/dr ex:install <module>`), add its key under *Configuration > System >
 Keys*, and choose its models under *Configuration > AI > AI Default Settings*:
 
 - amazee.io (`ai_provider_amazeeio`)
@@ -198,7 +214,7 @@ settings.
 
 ## Requirements
 
-Drupal core 11.4 or 12, or the [Website](https://www.drupal.org/project/website) project template;
+Drupal core 11.5 or 12, or the [Website](https://www.drupal.org/project/website) project template;
 [Drupal AI](https://www.drupal.org/project/ai),
 [Avatar](https://www.drupal.org/project/avatar), [AI Avatar](https://www.drupal.org/project/ai_avatar),
 [Avatar Space](https://www.drupal.org/project/avatar_space), [Web Dashboard](https://www.drupal.org/project/webdashboard)

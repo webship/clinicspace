@@ -7,6 +7,7 @@ clinicadministrator
 clinicappointment
 clinicappointments
 clinicassistant
+clinicchat
 clinicdoctor
 clinicdoctors
 cliniceditor
@@ -24,12 +25,15 @@ clinicservice
 clinicservices
 clinicspace
 clinicspecialty
+clubchat
 deepchat
+devchat
 drupalcode
 Druplicon
 echoai
 elevenlabs
 esac
+familyspace
 fathi
 flyp
 ginclinicchat
@@ -37,6 +41,7 @@ haddad
 infobars
 karim
 kowalski
+mglaman
 Natshah
 nodesource
 Okafor
@@ -47,10 +52,11 @@ saleh
 samir
 swiftshader
 Theo
-Theo's
 theos
+Theo's
 vogel
 webdashboard
+webform
 webship
 yara
 yarnrc

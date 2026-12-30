@@ -37,9 +37,10 @@ install:
   # The dashboards, built with Display Builder.
   - display_builder
   - webdashboard
-  - toolbar
-  # Gin, the theme of the whole space, and its log-in page.
-  - gin
+  # Navigation, the administration sidebar, Default Admin, the theme of the
+  # whole space, and Gin Login for its log-in page.
+  - navigation
+  - default_admin
   - gin_login
   # The consent manager: the guide's chat is set to load without asking.
 config:
@@ -50,21 +51,17 @@ config:
     display_builder:
       - display_builder.profile.default
   actions:
-    # The administration theme, Gin, is the theme of the whole space: the
-    # clinic's pages and the forms the staff use look the same.
+    # Default Admin, Drupal core's administration theme, is the theme of the
+    # whole space: the clinic's pages and the forms the staff use look the same.
     system.theme:
       simpleConfigUpdate:
-        default: gin
-        admin: gin
-    # The Clinic Space logo, colors and log-in page (Avatar Space), and the
-    # toolbar at the top: the left of the page is the guide's chat.
-    gin.settings:
+        default: default_admin
+        admin: default_admin
+    # The Clinic Space logo, colors and log-in page (Avatar Space): Default
+    # Admin in the space's colors, Navigation with its logo.
+    default_admin.settings:
       brandSpace: clinic
-      simpleConfigUpdate:
-        classic_toolbar: horizontal
     avatar_space.settings:
-      simpleConfigUpdate:
-        top_toolbar: true
       # Patients see only their own records. A patient's profile and their
       # appointments are seen by the staff ("View private people") and by the
       # patient, through the accounts they list; an appointment request and the
@@ -115,7 +112,7 @@ config:
         - 'can view clinicmanager webdashboard'
         - 'access content'
         - 'access content overview'
-        - 'access toolbar'
+        - 'access navigation'
         - 'view private people'
         - 'talk to avatars'
         - 'use avatar cameras'
@@ -154,7 +151,7 @@ config:
         - 'can view clinicdoctor webdashboard'
         - 'access content'
         - 'access content overview'
-        - 'access toolbar'
+        - 'access navigation'
         - 'view private people'
         - 'talk to avatars'
         - 'use avatar cameras'
@@ -170,7 +167,7 @@ config:
         - 'can view clinicnurse webdashboard'
         - 'access content'
         - 'access content overview'
-        - 'access toolbar'
+        - 'access navigation'
         - 'view private people'
         - 'talk to avatars'
         - 'use avatar cameras'
@@ -185,7 +182,7 @@ config:
         - 'can view clinicreceptionist webdashboard'
         - 'access content'
         - 'access content overview'
-        - 'access toolbar'
+        - 'access navigation'
         - 'view private people'
         - 'talk to avatars'
         - 'use avatar cameras'
